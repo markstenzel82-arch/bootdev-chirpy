@@ -1,0 +1,6 @@
+#Compiled binaries
+out
+chirpy
+
+# Or ignore all executables without extensions
+# /out
